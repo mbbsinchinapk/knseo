@@ -269,6 +269,23 @@ details p {
   min-height: 120px;
 }
 
+.form-status {
+  margin-top: 15px;
+}
+
+.honeypot {
+  position: absolute;
+  left: -10000px;
+}
+
+.form-status.error {
+  color: #b42318;
+}
+
+.form-status.success {
+  color: #067647;
+}
+
 footer {
   background: #041326;
   color: white;
@@ -618,7 +635,7 @@ responsible optimization and measurable progress.</p>
 </div>
 
 <div class="contact-box">
-<form id="contactForm">
+<form id="contactForm" method="post" action="/api/contact">
 
 <label for="name">Your Name</label>
 <input id="name" name="name" required placeholder="Your name">
@@ -633,7 +650,13 @@ responsible optimization and measurable progress.</p>
 <textarea id="message" name="message" required
 placeholder="Tell us about your project"></textarea>
 
+<div class="honeypot" aria-hidden="true">
+<label for="company">Leave this field empty</label>
+<input id="company" name="company" tabindex="-1" autocomplete="off">
+</div>
+
 <button class="btn" type="submit">Send Enquiry</button>
+<p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
 
 </form>
 </div>
@@ -695,10 +718,37 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 /* Copyright year */
 document.getElementById("year").textContent = new Date().getFullYear();
 
-/* Contact form placeholder */
-document.getElementById("contactForm").addEventListener("submit", function(e) {
+/* Contact form */
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
   e.preventDefault();
-  alert("Please connect this form to your email or website backend before accepting enquiries.");
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  const status = document.getElementById("formStatus");
+  status.textContent = "Sending your enquiry...";
+  status.className = "form-status";
+  submitButton.disabled = true;
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    });
+
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      throw new Error(result.error || "Your enquiry could not be sent. Please try again.");
+    }
+
+    form.reset();
+    status.textContent = "Thank you. Your enquiry has been sent.";
+    status.classList.add("success");
+  } catch (error) {
+    status.textContent = error.message || "Your enquiry could not be sent. Please try again.";
+    status.classList.add("error");
+  } finally {
+    submitButton.disabled = false;
+  }
 });
 </script>
 
