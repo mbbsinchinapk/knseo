@@ -1,728 +1,227 @@
 <!DOCTYPE html>
 <html lang="en-PK">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>KN SEO | Professional SEO Agency in Pakistan</title>
-<meta name="google-site-verification" content="wAkF5W705_mOvvOnkW3WZ4wQsY1Wg8cZOrDaWEE9Nd8">
-
-<meta name="description" content="KN SEO is a professional SEO and digital marketing agency serving businesses across Pakistan. Explore technical SEO, link building, content writing and local SEO services.">
-
+<title>SEO Company in Pakistan | KN SEO – Rank Higher on Google</title>
+<meta name="description" content="KN SEO is an SEO agency in Pakistan. Get technical SEO, local SEO, link building and content that grow organic traffic and leads. Request a free audit.">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="author" content="KN SEO">
 <meta name="theme-color" content="#071b35">
-
-<!-- Canonical URL is generated automatically -->
-<link rel="canonical" id="canonical">
-
-<!-- Social media SEO -->
+<link rel="canonical" href="https://knseo.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KN SEO">
-<meta property="og:title" content="KN SEO | SEO Agency in Pakistan">
-<meta property="og:description" content="Professional website optimization, link building and digital marketing services across Pakistan.">
+<meta property="og:title" content="SEO Services in Pakistan | KN SEO">
+<meta property="og:description" content="Ethical, research-based SEO and digital marketing to help Pakistani businesses rank on Google and attract the right customers.">
 <meta property="og:image" content="/images/kn-seo-social.jpg">
-<meta property="og:url" id="og-url">
-
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KN SEO | SEO Agency Pakistan">
-<meta name="twitter:description" content="Build a stronger online presence with KN SEO.">
-<meta name="twitter:image" content="/images/kn-seo-social.jpg">
-
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  line-height: 1.7;
-  color: #27364a;
-}
-
-.container {
-  width: 90%;
-  max-width: 1150px;
-  margin: auto;
-}
-
-header {
-  background: #071b35;
-  color: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-nav {
-  min-height: 75px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: bold;
-  color: white;
-  text-decoration: none;
-}
-
-.logo span {
-  color: #54a0ff;
-}
-
-.nav-links {
-  display: flex;
-  list-style: none;
-  gap: 23px;
-}
-
-.nav-links a {
-  color: white;
-  text-decoration: none;
-}
-
-.menu-button {
-  display: none;
-  color: white;
-  background: none;
-  border: 0;
-  font-size: 26px;
-}
-
-.hero {
-  background: linear-gradient(120deg,#071b35,#123e72);
-  color: white;
-  padding: 110px 0;
-}
-
-.hero h1 {
-  font-size: clamp(35px,5vw,58px);
-  line-height: 1.2;
-  max-width: 850px;
-  margin: 20px 0;
-}
-
-.hero p {
-  max-width: 720px;
-  color: #d8e5f5;
-  font-size: 18px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 13px 25px;
-  background: #1266df;
-  color: white;
-  text-decoration: none;
-  border: 0;
-  border-radius: 5px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-section {
-  padding: 75px 0;
-}
-
-h2 {
-  color: #071b35;
-  font-size: 34px;
-  margin-bottom: 18px;
-}
-
-.section-heading {
-  text-align: center;
-  max-width: 750px;
-  margin: 0 auto 40px;
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 35px;
-}
-
-.about-panel {
-  background: #eaf3ff;
-  padding: 30px;
-  border-radius: 10px;
-}
-
-.services {
-  background: #f5f8fc;
-}
-
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-}
-
-.service-card {
-  background: white;
-  padding: 25px;
-  border: 1px solid #e2e9f1;
-  border-radius: 9px;
-}
-
-.service-card h3 {
-  color: #071b35;
-  margin-bottom: 10px;
-}
-
-.service-card p {
-  color: #68778b;
-}
-
-.why-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 20px;
-}
-
-.why-item {
-  background: #f5f8fc;
-  padding: 25px;
-  border-left: 4px solid #1266df;
-}
-
-.coverage {
-  background: #071b35;
-  color: white;
-  text-align: center;
-}
-
-.coverage h2 {
-  color: white;
-}
-
-.coverage p {
-  max-width: 800px;
-  margin: auto;
-}
-
-.cities {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 25px;
-}
-
-.cities span {
-  padding: 8px 16px;
-  border-radius: 25px;
-  background: #17385e;
-}
-
-.faq {
-  max-width: 850px;
-  margin: auto;
-}
-
-details {
-  padding: 20px;
-  border-bottom: 1px solid #ddd;
-}
-
-summary {
-  cursor: pointer;
-  font-weight: bold;
-  color: #071b35;
-}
-
-details p {
-  margin-top: 12px;
-}
-
-.contact {
-  background: #f5f8fc;
-}
-
-.contact-box {
-  max-width: 700px;
-  margin: auto;
-  background: white;
-  padding: 30px;
-  border-radius: 10px;
-}
-
-.contact-box input,
-.contact-box textarea {
-  width: 100%;
-  padding: 13px;
-  margin: 8px 0 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  font: inherit;
-}
-
-.contact-box textarea {
-  min-height: 120px;
-}
-
-.form-status {
-  margin-top: 15px;
-}
-
-.honeypot {
-  position: absolute;
-  left: -10000px;
-}
-
-.form-status.error {
-  color: #b42318;
-}
-
-.form-status.success {
-  color: #067647;
-}
-
-footer {
-  background: #041326;
-  color: white;
-  text-align: center;
-  padding: 35px 0;
-}
-
-.skip-link {
-  position: absolute;
-  left: -9999px;
-}
-
-.skip-link:focus {
-  left: 10px;
-  top: 10px;
-  z-index: 2000;
-  background: white;
-  color: black;
-  padding: 10px;
-}
-
-@media(max-width:800px) {
-  .service-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media(max-width:650px) {
-  .menu-button {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 75px;
-    left: 0;
-    width: 100%;
-    background: #071b35;
-    padding: 20px;
-    flex-direction: column;
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .service-grid,
-  .why-grid {
-    grid-template-columns: 1fr;
-  }
-
-  section {
-    padding: 55px 0;
-  }
-}
-</style>
-
-<!-- Structured data -->
-<script type="application/ld+json" id="seo-schema">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "#organization",
-      "name": "KN SEO",
-      "description": "SEO and digital marketing agency serving businesses across Pakistan.",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Pakistan"
-      },
-      "knowsAbout": [
-        "Search Engine Optimization",
-        "Technical SEO",
-        "Link Building",
-        "Content Writing",
-        "Local SEO",
-        "Digital Marketing"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "#website",
-      "name": "KN SEO",
-      "inLanguage": "en-PK",
-      "publisher": {
-        "@id": "#organization"
-      }
-    }
-  ]
-}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"KN SEO","url":"https://knseo.vercel.app/","description":"SEO and digital marketing agency in Pakistan offering technical SEO, local SEO, link building, content writing and SEO audits.","areaServed":{"@type":"Country","name":"Pakistan"},"serviceType":["SEO","Local SEO","Technical SEO","Link Building","SEO Content Writing","Digital Marketing"]}
 </script>
-
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do you guarantee Google rankings?","acceptedAnswer":{"@type":"Answer","text":"No, and be cautious of any agency that does. Nobody controls Google's algorithm. We promise ethical work, clear communication and measurable progress in visibility, traffic and enquiries."}},
+{"@type":"Question","name":"How long does SEO take to show results?","acceptedAnswer":{"@type":"Answer","text":"It depends on your website's condition, your industry, the competition and the work needed. Most sites need consistent effort over several months to see meaningful gains."}},
+{"@type":"Question","name":"Do you work with businesses across Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Yes. We serve clients in Lahore, Karachi, Islamabad and every other city. Projects are handled online."}},
+{"@type":"Question","name":"What does an SEO audit include?","acceptedAnswer":{"@type":"Answer","text":"Technical health, site speed, mobile usability, on-page elements, content quality, backlinks and competitors, followed by a prioritized list of what to fix first."}}
+]}
+</script>
+<style>
+:root{--navy:#071b35;--ink:#14233a;--mut:#53627a;--bg:#f6f8fb;--card:#fff;--line:#dde4ee;--acc:#f2a93b;--teal:#0f7c86;--r:10px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:400 1.05rem/1.7 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:"Bricolage Grotesque",Manrope,sans-serif;line-height:1.15;margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.55rem,3.2vw,2.2rem)}h3{font-size:1.15rem;margin-bottom:.3em}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--teal)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--navy);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav .logo{color:#fff;font:700 1.25rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:#c9d6e8;text-decoration:none;font-size:.95rem}nav ul a:hover{color:#fff}
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px}
+.hero p{color:#c9d6e8;font-size:1.15rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 16px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--r);font-weight:700;text-decoration:none;border:2px solid var(--acc);background:var(--acc);color:#1b1300;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn.ghost{background:transparent;color:#fff}
+.trust{color:#9fb3cf;font-size:.95rem;margin:0}
+section{padding:60px 0}section.alt{background:#fff;border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.card p{margin:0;color:var(--mut);font-size:.98rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:6px 0 6px 28px;position:relative}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+ul.cross li:before{content:"✕";color:#b4412f}
+ol.steps{padding-left:22px;margin:20px 0 0}ol.steps li{margin-bottom:12px}
+.cities{font-weight:700;color:var(--navy)}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--mut)}
+.cta{background:var(--navy);color:#fff}.cta p{color:#c9d6e8}
+form{display:grid;gap:12px;max-width:560px;margin-top:20px}
+label{font-weight:700;font-size:.95rem;color:#fff}
+input,textarea{width:100%;padding:12px;border:1px solid #3a5278;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+.hp{position:absolute;left:-999px}
+footer{background:#04111f;color:#9fb3cf;padding:32px 0;font-size:.95rem}footer a{color:#c9d6e8}
+.form-status{margin:4px 0 0}.form-status.error{color:#ffb4a9}.form-status.success{color:#86efac}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home">KN SEO</a>
+<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="/blog">Blog</a></li><li><a href="#why-us">Why Us</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
 
-<a href="#main-content" class="skip-link">Skip to main content</a>
+<main id="main">
+<div class="hero" id="home"><div class="wrap">
+<h1>SEO Services in Pakistan That Bring You Customers, Not Just Traffic</h1>
+<p>When someone searches for what you sell, your business should be the one they find. KN SEO is an SEO and digital marketing agency that helps Pakistani businesses rank higher on Google, attract the right visitors and turn searches into enquiries, using technical SEO, useful content and ethical link building.</p>
+<div class="btns"><a class="btn" href="#contact">Get a Free SEO Audit</a><a class="btn ghost" href="#services">Explore Services</a></div>
+<p class="trust">White-hat SEO only. Online service across Pakistan. Honest, clear reporting.</p>
+</div></div>
 
-<header>
-<div class="container">
-<nav>
-<a href="#home" class="logo">KN <span>SEO</span></a>
+<section id="about"><div class="wrap">
+<h2>An SEO Agency That Puts Your Business Goals First</h2>
+<p>KN SEO is a digital marketing agency serving businesses across Pakistan. Good SEO isn't about tricks. It's about making your website fast, useful, trustworthy and easy to understand for both Google and your customers.</p>
+<p>Every project starts with research: your industry, your audience, their search intent and the competitors already ranking. From that we build an SEO strategy that fits your market, your budget and your goals. You get open communication, realistic timelines and growth that lasts.</p>
+<div class="two">
+<div class="card"><h3>Our Mission</h3><p>To help businesses reach the right audience through useful content, responsible SEO and effective digital marketing.</p></div>
+<div class="card"><h3>Our Vision</h3><p>To be a trusted digital growth partner for companies across Pakistan, known for quality work and lasting relationships.</p></div>
+</div></div></section>
 
-<button class="menu-button" id="menuButton"
-aria-label="Open navigation">☰</button>
-
-<ul class="nav-links" id="navLinks">
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About Us</a></li>
-<li><a href="#services">Services</a></li>
-<li><a href="/blog">Blog</a></li>
-<li><a href="#why-us">Why Choose Us</a></li>
-<li><a href="#faq">FAQs</a></li>
-<li><a href="#contact">Contact</a></li>
+<section class="alt"><div class="wrap">
+<h2>Does Any of This Sound Familiar?</h2>
+<ul class="tick cross">
+<li>Your website isn't showing up on Google, or only for your own business name</li>
+<li>You get traffic, but very few enquiries or sales</li>
+<li>Competitors rank above you for the keywords that matter</li>
+<li>Your site is slow, not mobile-friendly or has indexing errors</li>
+<li>You don't appear in Google Maps for your city</li>
+<li>You've paid for SEO before and can't tell what was actually done</li>
 </ul>
-</nav>
-</div>
-</header>
+<div class="btns"><a class="btn" href="#contact">Tell us what's holding your site back</a></div>
+</div></section>
 
-<main id="main-content">
+<section id="services"><div class="wrap">
+<h2>Our SEO and Digital Marketing Services</h2>
+<p>Everything your website needs to rank higher, load faster and convert more visitors.</p>
+<div class="grid">
+<article class="card"><h3>Keyword Research and Search Intent</h3><p>We find the terms your customers really search for, weighing search volume, keyword difficulty and intent, so each page targets traffic that can turn into business.</p></article>
+<article class="card"><h3>On-Page SEO</h3><p>We optimize titles, meta descriptions, headings, content structure, images and internal links, so search engines understand each page and visitors find answers quickly.</p></article>
+<article class="card"><h3>Technical SEO</h3><p>We audit crawling, indexing, site speed, mobile usability, site structure, structured data and Core Web Vitals, and fix the issues that quietly hold rankings back.</p></article>
+<article class="card"><h3>Link Building</h3><p>We earn relevant, quality backlinks through outreach, contextual placements and trusted publishers, with no spam networks and no risky shortcuts.</p></article>
+<article class="card"><h3>SEO Content Writing</h3><p>We create blog posts, service pages and website copy that match search intent, read naturally and build authority over time.</p></article>
+<article class="card"><h3>Local SEO</h3><p>We help you appear in Google Maps and local results through Google Business Profile optimization, local citations, review strategy and city-focused pages.</p></article>
+<article class="card"><h3>Website SEO Audit</h3><p>A full review of your technical health, on-page SEO, content, backlinks and competitors, with a prioritized action plan so you know what to fix first.</p></article>
+<article class="card"><h3>Competitor Analysis</h3><p>We study the keywords, content and backlinks of sites outranking you, then find the gaps you can use.</p></article>
+<article class="card"><h3>Digital Marketing Strategy</h3><p>Practical online marketing plans that connect SEO, content and local presence to your business objectives.</p></article>
+</div></div></section>
 
-<section class="hero" id="home">
-<div class="container">
-<h1>Professional SEO &amp; Digital Marketing Agency in Pakistan</h1>
+<section class="alt"><div class="wrap two">
+<div><h2>What You Can Expect</h2>
+<ul class="tick">
+<li>A clear SEO roadmap showing what we'll do and why</li>
+<li>Keyword targets matched to real customer intent</li>
+<li>Fixes for technical and on-page issues, explained in plain language</li>
+<li>New or improved content built to rank and convert</li>
+<li>Quality backlinks from relevant sources</li>
+<li>Regular reports on rankings, traffic and enquiries</li>
+</ul></div>
+<div><h2>Our Process</h2>
+<ol class="steps">
+<li><strong>Discovery:</strong> we learn your business, goals, audience and website.</li>
+<li><strong>Audit and research:</strong> we analyze technical SEO, content, keywords, backlinks and competitors.</li>
+<li><strong>Strategy:</strong> a prioritized plan focused on what matters most.</li>
+<li><strong>Implementation:</strong> we optimize pages, fix issues, publish content and build links.</li>
+<li><strong>Tracking and reporting:</strong> honest updates on rankings, traffic and enquiries.</li>
+<li><strong>Ongoing improvement:</strong> we keep refining as results and markets change.</li>
+</ol></div>
+</div></section>
 
-<p>
-KN SEO brings together an experienced team dedicated to helping
-businesses strengthen their online presence. We provide strategic
-website optimization, quality content, link building and digital
-marketing services designed around real business objectives.
-</p>
+<section><div class="wrap">
+<h2>SEO for Businesses in Every Industry</h2>
+<ul class="tick">
+<li>Local shops, clinics, schools and service providers</li>
+<li>E-commerce and Shopify stores</li>
+<li>Real estate agencies and developers</li>
+<li>Restaurants, hotels and hospitality brands</li>
+<li>Startups, consultants and B2B companies</li>
+</ul>
+<p>Not sure SEO is right for you? <a href="#contact">Ask us. We'll give you an honest answer.</a></p>
+</div></section>
 
-<a href="#contact" class="btn">Discuss Your Project</a>
-</div>
-</section>
+<section class="alt" id="why-us"><div class="wrap two">
+<div><h2>Why Businesses Choose KN SEO</h2>
+<ul class="tick">
+<li><strong>Research-based strategy:</strong> built around your site, industry and competitors.</li>
+<li><strong>Ethical white-hat SEO:</strong> we follow Google's guidelines to protect you from penalties.</li>
+<li><strong>Honest communication:</strong> realistic timelines and plain explanations.</li>
+<li><strong>Quality first:</strong> relevance, content quality and user experience.</li>
+<li><strong>Goal-driven:</strong> leads, enquiries and sales, not vanity metrics.</li>
+</ul></div>
+<div><h2>What We Don't Do</h2>
+<ul class="tick cross">
+<li>We don't guarantee #1 rankings. No one honestly can.</li>
+<li>We don't use spam links, private blog networks or keyword stuffing.</li>
+<li>We don't hide behind jargon or confusing reports.</li>
+</ul></div>
+</div></section>
 
-<section id="about">
-<div class="container about-grid">
+<section><div class="wrap">
+<h2>SEO Company Serving Businesses Across Pakistan</h2>
+<p>We provide SEO services nationwide and work smoothly with clients online:</p>
+<p class="cities">SEO in Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, Quetta, Gujranwala and Sialkot.</p>
+<p>Whether you need local SEO to reach nearby customers or a national strategy to compete across Pakistan, we'll build the plan around your market.</p>
+</div></section>
 
-<div>
-<h2>About KN SEO</h2>
+<section class="alt" id="faq"><div class="wrap">
+<h2>Frequently Asked Questions About SEO in Pakistan</h2>
+<details><summary>What SEO services does KN SEO provide?</summary><p>Keyword research, on-page SEO, technical SEO, link building, SEO content writing, local SEO, website SEO audits, competitor analysis and digital marketing strategy.</p></details>
+<details><summary>Do you work with businesses across Pakistan?</summary><p>Yes. We serve clients in Lahore, Karachi, Islamabad and every other city. Projects are handled online, so location is never a barrier.</p></details>
+<details><summary>How long does SEO take to show results?</summary><p>It depends on your website's condition, your industry, the competition and the work needed. SEO is a long-term investment, and most sites need consistent effort over several months to see meaningful gains in rankings and organic traffic.</p></details>
+<details><summary>Do you guarantee Google rankings?</summary><p>No, and be cautious of any agency that does. Nobody controls Google's algorithm. We promise ethical work, clear communication and measurable progress in visibility, traffic and enquiries.</p></details>
+<details><summary>What does an SEO audit include?</summary><p>Technical health, site speed, mobile usability, on-page elements, content quality, backlinks and competitors, followed by a prioritized list of what to fix first.</p></details>
+<details><summary>What is local SEO, and do I need it?</summary><p>Local SEO helps you appear in Google Maps and "near me" searches. If you serve customers in a specific city or area, it's one of the best ways to reach people who are ready to buy.</p></details>
+<details><summary>What's the difference between on-page and technical SEO?</summary><p>On-page SEO improves what visitors see: titles, headings and content. Technical SEO improves how search engines access your site: crawling, indexing, speed and structure. You need both.</p></details>
+<details><summary>Is link building safe?</summary><p>Yes, when done properly. We focus on relevant links from trusted sources and avoid spam tactics that can cause penalties.</p></details>
+<details><summary>How much does SEO cost?</summary><p>It depends on your goals, competition and the work required. After reviewing your website, we'll recommend a plan and explain the cost clearly before you commit.</p></details>
+<details><summary>How do I get started?</summary><p>Send us your website and goals using the form below. We'll review your site and reply with the next steps.</p></details>
+</div></section>
 
-<p>
-KN SEO is a professional digital marketing agency serving businesses
-across Pakistan. Our team combines practical experience, research
-and strategic thinking to improve website quality and online visibility.
-</p>
-
-<p>
-We understand that every business has different goals. Our approach
-focuses on understanding each client's industry, audience and
-competition before developing a suitable strategy.
-</p>
-
-<p>
-From website improvements to content development and link building,
-we aim to deliver professional work with transparent communication
-and a focus on long-term business growth.
-</p>
-</div>
-
-<div class="about-panel">
-<h2>Our Mission</h2>
-<p>
-To help businesses reach relevant audiences through useful content,
-responsible optimization and effective digital strategies.
-</p>
-
-<h2>Our Vision</h2>
-<p>
-To become a trusted digital growth partner for companies throughout
-Pakistan through quality service and lasting client relationships.
-</p>
-</div>
-
-</div>
-</section>
-
-<section class="services" id="services">
-<div class="container">
-
-<div class="section-heading">
-<h2>Our Professional Services</h2>
-<p>
-Complete digital solutions to improve your website's quality,
-visibility and customer experience.
-</p>
-</div>
-
-<div class="service-grid">
-
-<article class="service-card">
-<h3>Keyword Research</h3>
-<p>Researching relevant search terms, competition and customer intent.</p>
-</article>
-
-<article class="service-card">
-<h3>On-Page Optimization</h3>
-<p>Improving page titles, headings, content structure and internal links.</p>
-</article>
-
-<article class="service-card">
-<h3>Technical SEO</h3>
-<p>Reviewing indexing, crawling, mobile usability and technical website issues.</p>
-</article>
-
-<article class="service-card">
-<h3>Link Building</h3>
-<p>Relevant outreach, contextual placements and suitable publishing opportunities.</p>
-</article>
-
-<article class="service-card">
-<h3>Content Writing</h3>
-<p>Developing informative articles, website copy and service page content.</p>
-</article>
-
-<article class="service-card">
-<h3>Local SEO</h3>
-<p>Helping local businesses improve their visibility in relevant local searches.</p>
-</article>
-
-<article class="service-card">
-<h3>Website SEO Audit</h3>
-<p>Identifying technical, content and website optimization opportunities.</p>
-</article>
-
-<article class="service-card">
-<h3>Competitor Analysis</h3>
-<p>Studying competitor strategies and identifying opportunities for improvement.</p>
-</article>
-
-<article class="service-card">
-<h3>Digital Marketing</h3>
-<p>Developing practical online marketing strategies around business objectives.</p>
-</article>
-
-</div>
-</div>
-</section>
-
-<section id="why-us">
-<div class="container">
-
-<div class="section-heading">
-<h2>Why Choose KN SEO?</h2>
-<p>
-A professional team, thoughtful planning and a quality-focused
-approach to every project.
-</p>
-</div>
-
-<div class="why-grid">
-
-<div class="why-item">
-<h3>Experienced Team</h3>
-<p>Practical knowledge across website optimization and digital marketing.</p>
-</div>
-
-<div class="why-item">
-<h3>Research-Based Strategy</h3>
-<p>Recommendations informed by your website, industry and audience.</p>
-</div>
-
-<div class="why-item">
-<h3>Professional Communication</h3>
-<p>Clear project discussions and realistic expectations.</p>
-</div>
-
-<div class="why-item">
-<h3>Quality-Focused Delivery</h3>
-<p>Attention to relevance, content quality and sustainable practices.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section class="coverage">
-<div class="container">
-<h2>Serving Businesses Across Pakistan</h2>
-<p>
-We work with businesses in different industries and locations.
-Our services are available to clients throughout Pakistan.
-</p>
-
-<div class="cities">
-<span>Lahore</span>
-<span>Karachi</span>
-<span>Islamabad</span>
-<span>Rawalpindi</span>
-<span>Faisalabad</span>
-<span>Multan</span>
-<span>Peshawar</span>
-<span>Quetta</span>
-<span>Gujranwala</span>
-<span>Sialkot</span>
-</div>
-</div>
-</section>
-
-<section id="faq">
-<div class="container">
-<div class="section-heading">
-<h2>Frequently Asked Questions</h2>
-</div>
-
-<div class="faq">
-
-<details>
-<summary>What services does KN SEO provide?</summary>
-<p>We provide technical optimization, keyword research, link building,
-content writing, local SEO and website audits.</p>
-</details>
-
-<details>
-<summary>Does KN SEO work throughout Pakistan?</summary>
-<p>Yes. We serve businesses across Pakistan and can discuss projects remotely.</p>
-</details>
-
-<details>
-<summary>How long does it take to see progress?</summary>
-<p>Results depend on your website, industry, competition and the work
-required. Search improvements generally take time and ongoing effort.</p>
-</details>
-
-<details>
-<summary>Do you guarantee Google rankings?</summary>
-<p>No. We do not promise specific rankings. We focus on professional,
-responsible optimization and measurable progress.</p>
-</details>
-
-</div>
-</div>
-</section>
-
-<section class="contact" id="contact">
-<div class="container">
-
-<div class="section-heading">
-<h2>Contact KN SEO</h2>
-<p>Tell us about your website and your digital growth objectives.</p>
-</div>
-
-<div class="contact-box">
-<form id="contactForm" method="post" action="/api/contact">
-
-<label for="name">Your Name</label>
-<input id="name" name="name" required placeholder="Your name">
-
-<label for="email">Email Address</label>
-<input id="email" name="email" type="email" required placeholder="Your email">
-
-<label for="website">Website URL</label>
-<input id="website" name="website" type="url" placeholder="https://example.com">
-
-<label for="message">Your Requirements</label>
-<textarea id="message" name="message" required
-placeholder="Tell us about your project"></textarea>
-
-<div class="honeypot" aria-hidden="true">
-<label for="company">Leave this field empty</label>
-<input id="company" name="company" tabindex="-1" autocomplete="off">
-</div>
-
-<button class="btn" type="submit">Send Enquiry</button>
+<section class="cta" id="contact"><div class="wrap">
+<h2>Ready to Grow Your Visibility on Google?</h2>
+<p>Tell us about your website and your goals. We'll reply with a clear picture of where you stand and what to do next.</p>
+<form id="contactForm" action="/api/contact" method="post">
+<div><label for="n">Your name</label><input id="n" name="name" required autocomplete="name"></div>
+<div><label for="e">Email address</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+<div><label for="u">Website URL</label><input id="u" name="website" type="url" placeholder="https://"></div>
+<div><label for="m">What do you want to achieve?</label><textarea id="m" name="message" rows="4" required></textarea></div>
+<div class="hp" aria-hidden="true"><label>Leave this field empty<input name="company" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit">Request My Free SEO Audit</button>
 <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-
 </form>
-</div>
-</div>
-</section>
-
+</div></section>
 </main>
 
-<footer>
-<div class="container">
-<a href="#home" class="logo">KN <span>SEO</span></a>
-<p>Professional digital marketing and website optimization services across Pakistan.</p>
-<p>© <span id="year"></span> KN SEO. All rights reserved.</p>
-</div>
-</footer>
-
+<footer><div class="wrap">
+<strong style="color:#fff">KN SEO</strong> – Professional SEO and digital marketing services across Pakistan.<br>
+<a href="#services">Services</a> · <a href="/blog">Blog</a> · <a href="#faq">FAQs</a> · <a href="#contact">Contact</a><br>
+© <span id="year"></span> KN SEO. All rights reserved.
+</div></footer>
 <script>
-/* Automatically use the current domain */
-(function() {
-  const canonical = document.getElementById("canonical");
-  const ogUrl = document.getElementById("og-url");
-
-  const currentURL = window.location.origin + window.location.pathname;
-
-  canonical.href = currentURL;
-  ogUrl.content = currentURL;
-
-  const schema = document.getElementById("seo-schema");
-  const data = JSON.parse(schema.textContent);
-
-  data["@graph"].forEach(item => {
-    if (item["@id"] === "#organization") {
-      item["@id"] = currentURL + "#organization";
-      item.url = window.location.origin + "/";
-    }
-
-    if (item["@id"] === "#website") {
-      item["@id"] = currentURL + "#website";
-      item.url = window.location.origin + "/";
-      item.publisher["@id"] = currentURL + "#organization";
-    }
-  });
-
-  schema.textContent = JSON.stringify(data);
-})();
-
-/* Mobile navigation */
-const menuButton = document.getElementById("menuButton");
-const navLinks = document.getElementById("navLinks");
-
-menuButton.addEventListener("click", function() {
-  navLinks.classList.toggle("active");
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => navLinks.classList.remove("active"));
-});
-
-/* Copyright year */
 document.getElementById("year").textContent = new Date().getFullYear();
 
-/* Contact form */
-document.getElementById("contactForm").addEventListener("submit", async function(e) {
-  e.preventDefault();
-  const form = e.currentTarget;
+document.getElementById("contactForm").addEventListener("submit", async function(event) {
+  event.preventDefault();
+  const form = event.currentTarget;
   const submitButton = form.querySelector('button[type="submit"]');
   const status = document.getElementById("formStatus");
   status.textContent = "Sending your enquiry...";
@@ -735,7 +234,6 @@ document.getElementById("contactForm").addEventListener("submit", async function
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(Object.fromEntries(new FormData(form)))
     });
-
     const result = await response.json().catch(() => ({}));
     if (!response.ok) {
       throw new Error(result.error || "Your enquiry could not be sent. Please try again.");
@@ -752,6 +250,5 @@ document.getElementById("contactForm").addEventListener("submit", async function
   }
 });
 </script>
-
 </body>
 </html>
