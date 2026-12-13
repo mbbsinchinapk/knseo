@@ -48,8 +48,10 @@ module.exports = async function handler(req, res) {
   }
 
   const { GMAIL_USER, GMAIL_APP_PASSWORD, CONTACT_TO_EMAIL } = process.env;
-  if (!GMAIL_USER || !GMAIL_APP_PASSWORD) {
-    console.error("Contact form Gmail environment variables are not configured.");
+  const senderEmail = GMAIL_USER || "knseocomany@gmail.com";
+
+  if (!GMAIL_APP_PASSWORD) {
+    console.error("Contact form Gmail App Password is not configured.");
     return res.status(503).json({ error: "The contact form is temporarily unavailable." });
   }
 
@@ -58,14 +60,14 @@ module.exports = async function handler(req, res) {
   const transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
-      user: GMAIL_USER,
+      user: senderEmail,
       pass: GMAIL_APP_PASSWORD
     }
   });
 
   try {
     await transporter.sendMail({
-      from: GMAIL_USER,
+      from: senderEmail,
       to: recipientEmail,
       replyTo: cleanEmail,
       subject: "New website enquiry",
