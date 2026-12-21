@@ -1,1564 +1,829 @@
 <!DOCTYPE html>
-2
 <html lang="en-PK">
-3
 <head>
-4
 <meta charset="UTF-8">
-5
 <meta name="viewport" content="width=device-width, initial-scale=1">
-6
 
-7
 <title>KN SEO | Professional SEO Agency in Pakistan</title>
-8
 <meta name="google-site-verification" content="wAkF5W705_mOvvOnkW3WZ4wQsY1Wg8cZOrDaWEE9Nd8">
-9
 
-10
 <meta name="description" content="KN SEO is a professional SEO and digital marketing agency serving businesses across Pakistan. Explore technical SEO, link building, content writing and local SEO services.">
-11
 
-12
 <meta name="robots" content="index,follow,max-image-preview:large">
-13
 <meta name="author" content="KN SEO">
-14
 <meta name="theme-color" content="#071b35">
-15
 
-16
 <!-- Canonical URL is generated automatically -->
-17
 <link rel="canonical" id="canonical">
-18
 
-19
-
-
 <!-- Social media SEO -->
-20
 <meta property="og:type" content="website">
-21
 <meta property="og:site_name" content="KN SEO">
-22
 <meta property="og:title" content="KN SEO | SEO Agency in Pakistan">
-23
 <meta property="og:description" content="Professional website optimization, link building and digital marketing services across Pakistan.">
-24
 <meta property="og:image" content="/images/kn-seo-social.jpg">
-25
 <meta property="og:url" id="og-url">
-26
 
-27
 <meta name="twitter:card" content="summary_large_image">
-28
 <meta name="twitter:title" content="KN SEO | SEO Agency Pakistan">
-29
 <meta name="twitter:description" content="Build a stronger online presence with KN SEO.">
-30
 <meta name="twitter:image" content="/images/kn-seo-social.jpg">
-31
 
-32
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-33
 
-34
 <style>
-35
 * {
-36
   margin: 0;
-37
   padding: 0;
-38
   box-sizing: border-box;
-39
   scroll-behavior: smooth;
-40
 }
-41
 
-42
 body {
-43
   font-family: Arial, sans-serif;
-44
   line-height: 1.7;
-45
   color: #27364a;
-46
 }
-47
 
-48
 .container {
-49
   width: 90%;
-50
   max-width: 1150px;
-51
   margin: auto;
-52
 }
-53
 
-54
 header {
-55
   background: #071b35;
-56
   color: white;
-57
   position: sticky;
-58
   top: 0;
-59
   z-index: 100;
-60
 }
-61
 
-62
 nav {
-63
   min-height: 75px;
-64
   display: flex;
-65
   justify-content: space-between;
-66
   align-items: center;
-67
 }
-68
 
-69
 .logo {
-70
   font-size: 27px;
-71
   font-weight: bold;
-72
   color: white;
-73
   text-decoration: none;
-74
 }
-75
 
-76
 .logo span {
-77
   color: #54a0ff;
-78
 }
-79
 
-80
 .nav-links {
-81
   display: flex;
-82
   list-style: none;
-83
   gap: 23px;
-84
 }
-85
 
-86
 .nav-links a {
-87
   color: white;
-88
   text-decoration: none;
-89
 }
-90
 
-91
 .menu-button {
-92
   display: none;
-93
   color: white;
-94
   background: none;
-95
   border: 0;
-96
   font-size: 26px;
-97
 }
-98
 
-99
 .hero {
-100
   background: linear-gradient(120deg,#071b35,#123e72);
-101
   color: white;
-102
   padding: 110px 0;
-103
 }
-104
 
-105
 .hero h1 {
-106
   font-size: clamp(35px,5vw,58px);
-107
   line-height: 1.2;
-108
   max-width: 850px;
-109
   margin: 20px 0;
-110
 }
-111
 
-112
 .hero p {
-113
   max-width: 720px;
-114
   color: #d8e5f5;
-115
   font-size: 18px;
-116
 }
-117
 
-118
 .btn {
-119
   display: inline-block;
-120
   margin-top: 25px;
-121
   padding: 13px 25px;
-122
   background: #1266df;
-123
   color: white;
-124
   text-decoration: none;
-125
   border: 0;
-126
   border-radius: 5px;
-127
   font-weight: bold;
-128
   cursor: pointer;
-129
 }
-130
 
-131
 .whatsapp-button {
-132
   position: fixed;
-133
   right: 22px;
-134
   bottom: 22px;
-135
   z-index: 1000;
-136
   display: flex;
-137
   align-items: center;
-138
   gap: 9px;
-139
   min-height: 52px;
-140
   padding: 12px 18px;
-141
   border-radius: 999px;
-142
   background: #25d366;
-143
   color: #ffffff;
-144
   box-shadow: 0 8px 24px rgba(7, 27, 53, 0.24);
-145
   font-weight: bold;
-146
   line-height: 1;
-147
   text-decoration: none;
-148
 }
-149
 
-150
 .whatsapp-button:hover {
-151
   background: #20ba5a;
-152
 }
-153
 
-154
 .whatsapp-button:focus-visible {
-155
   outline: 3px solid #ffffff;
-156
   outline-offset: 3px;
-157
   box-shadow: 0 0 0 6px #071b35;
-158
 }
-159
 
-160
 .whatsapp-button svg {
-161
   width: 28px;
-162
   height: 28px;
-163
   flex: 0 0 auto;
-164
   fill: currentColor;
-165
 }
-166
 
-167
 section {
-168
   padding: 75px 0;
-169
 }
-170
 
-171
 h2 {
-172
   color: #071b35;
-173
   font-size: 34px;
-174
   margin-bottom: 18px;
-175
 }
-176
 
-177
 .section-heading {
-178
   text-align: center;
-179
   max-width: 750px;
-180
   margin: 0 auto 40px;
-181
 }
-182
 
-183
 .about-grid {
-184
   display: grid;
-185
   grid-template-columns: 1fr 1fr;
-186
   gap: 35px;
-187
 }
-188
 
-189
 .about-panel {
-190
   background: #eaf3ff;
-191
   padding: 30px;
-192
   border-radius: 10px;
-193
 }
-194
 
-195
 .services {
-196
   background: #f5f8fc;
-197
 }
-198
 
-199
 .service-grid {
-200
   display: grid;
-201
   grid-template-columns: repeat(3,1fr);
-202
   gap: 20px;
-203
 }
-204
 
-205
 .service-card {
-206
   background: white;
-207
   padding: 25px;
-208
   border: 1px solid #e2e9f1;
-209
   border-radius: 9px;
-210
 }
-211
 
-212
 .service-card h3 {
-213
   color: #071b35;
-214
   margin-bottom: 10px;
-215
 }
-216
 
-217
 .service-card p {
-218
   color: #68778b;
-219
 }
-220
 
-221
 .why-grid {
-222
   display: grid;
-223
   grid-template-columns: repeat(2,1fr);
-224
   gap: 20px;
-225
 }
-226
 
-227
 .why-item {
-228
   background: #f5f8fc;
-229
   padding: 25px;
-230
   border-left: 4px solid #1266df;
-231
 }
-232
 
-233
 .coverage {
-234
   background: #071b35;
-235
   color: white;
-236
   text-align: center;
-237
 }
-238
 
-239
 .coverage h2 {
-240
   color: white;
-241
 }
-242
 
-243
 .coverage p {
-244
   max-width: 800px;
-245
   margin: auto;
-246
 }
-247
 
-248
 .cities {
-249
   display: flex;
-250
   justify-content: center;
-251
   flex-wrap: wrap;
-252
   gap: 12px;
-253
   margin-top: 25px;
-254
 }
-255
 
-256
 .cities span {
-257
   padding: 8px 16px;
-258
   border-radius: 25px;
-259
   background: #17385e;
-260
 }
-261
 
-262
 .faq {
-263
   max-width: 850px;
-264
   margin: auto;
-265
 }
-266
 
-267
 details {
-268
   padding: 20px;
-269
   border-bottom: 1px solid #ddd;
-270
 }
-271
 
-272
 summary {
-273
   cursor: pointer;
-274
   font-weight: bold;
-275
   color: #071b35;
-276
 }
-277
 
-278
 details p {
-279
   margin-top: 12px;
-280
 }
-281
 
-282
 .contact {
-283
   background: #f5f8fc;
-284
 }
-285
 
-286
 .contact-box {
-287
   max-width: 700px;
-288
   margin: auto;
-289
   background: white;
-290
-  padding: 35px 30px;
-291
+  padding: 30px;
   border-radius: 10px;
-292
-  text-align: center;
-293
 }
-294
 
-295
-.contact-label {
-296
-  color: #68778b;
-297
-  font-size: 15px;
-298
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font: inherit;
 }
-299
 
-300
-.email-address {
-301
-  display: inline-block;
-302
-  margin-top: 6px;
-303
-  color: #071b35;
-304
-  font-size: clamp(20px, 4vw, 28px);
-305
-  font-weight: bold;
-306
-  text-decoration: none;
-307
-  word-break: break-all;
-308
+.contact-box textarea {
+  min-height: 120px;
 }
-309
 
-310
-.email-address:hover {
-311
-  color: #1266df;
-312
+.form-status {
+  margin-top: 15px;
 }
-313
 
-314
-.contact-note {
-315
-  margin-top: 18px;
-316
-  color: #68778b;
-317
-  font-size: 15px;
-318
-}
-319
-
-320
-footer {
-321
-  background: #041326;
-322
-  color: white;
-323
-  text-align: center;
-324
-  padding: 35px 0;
-325
-}
-326
-
-327
-.skip-link {
-328
+.honeypot {
   position: absolute;
-329
+  left: -10000px;
+}
+
+.form-status.error {
+  color: #b42318;
+}
+
+.form-status.success {
+  color: #067647;
+}
+
+footer {
+  background: #041326;
+  color: white;
+  text-align: center;
+  padding: 35px 0;
+}
+
+.skip-link {
+  position: absolute;
   left: -9999px;
-330
 }
-331
 
-332
 .skip-link:focus {
-333
   left: 10px;
-334
   top: 10px;
-335
   z-index: 2000;
-336
   background: white;
-337
   color: black;
-338
   padding: 10px;
-339
 }
-340
 
-341
 @media(max-width:800px) {
-342
   .service-grid {
-343
     grid-template-columns: repeat(2,1fr);
-344
   }
-345
 
-346
   .about-grid {
-347
     grid-template-columns: 1fr;
-348
   }
-349
 }
-350
 
-351
 @media(max-width:650px) {
-352
   .menu-button {
-353
     display: block;
-354
   }
-355
 
-356
   .nav-links {
-357
     display: none;
-358
     position: absolute;
-359
     top: 75px;
-360
     left: 0;
-361
     width: 100%;
-362
     background: #071b35;
-363
     padding: 20px;
-364
     flex-direction: column;
-365
   }
-366
 
-367
   .nav-links.active {
-368
     display: flex;
-369
   }
-370
 
-371
   .service-grid,
-372
   .why-grid {
-373
     grid-template-columns: 1fr;
-374
   }
-375
 
-376
   section {
-377
     padding: 55px 0;
-378
   }
-379
 
-380
   .whatsapp-button {
-381
     right: 16px;
-382
     bottom: 16px;
-383
     width: 56px;
-384
     height: 56px;
-385
     justify-content: center;
-386
     padding: 0;
-387
   }
-388
 
-389
   .whatsapp-button span {
-390
     position: absolute;
-391
     width: 1px;
-392
     height: 1px;
-393
     padding: 0;
-394
     margin: -1px;
-395
     overflow: hidden;
-396
     clip: rect(0, 0, 0, 0);
-397
     white-space: nowrap;
-398
     border: 0;
-399
   }
-400
 }
-401
 </style>
-402
 
-403
 <!-- Structured data -->
-404
 <script type="application/ld+json" id="seo-schema">
-405
 {
-406
   "@context": "https://schema.org",
-407
   "@graph": [
-408
     {
-409
       "@type": "Organization",
-410
       "@id": "#organization",
-411
       "name": "KN SEO",
-412
       "description": "SEO and digital marketing agency serving businesses across Pakistan.",
-413
       "areaServed": {
-414
         "@type": "Country",
-415
         "name": "Pakistan"
-416
       },
-417
       "knowsAbout": [
-418
         "Search Engine Optimization",
-419
         "Technical SEO",
-420
         "Link Building",
-421
         "Content Writing",
-422
         "Local SEO",
-423
         "Digital Marketing"
-424
       ]
-425
     },
-426
     {
-427
       "@type": "WebSite",
-428
       "@id": "#website",
-429
       "name": "KN SEO",
-430
       "inLanguage": "en-PK",
-431
       "publisher": {
-432
         "@id": "#organization"
-433
       }
-434
     }
-435
   ]
-436
 }
-437
 </script>
-438
 
-439
 </head>
-440
 
-441
 <body>
-442
 
-443
 <a href="#main-content" class="skip-link">Skip to main content</a>
-444
 
-445
 <header>
-446
 <div class="container">
-447
 <nav>
-448
 <a href="#home" class="logo">KN <span>SEO</span></a>
-449
 
-450
 <button class="menu-button" id="menuButton"
-451
 aria-label="Open navigation">☰</button>
-452
 
-453
 <ul class="nav-links" id="navLinks">
-454
 <li><a href="#home">Home</a></li>
-455
 <li><a href="#about">About Us</a></li>
-456
 <li><a href="#services">Services</a></li>
-457
 <li><a href="/blog">Blog</a></li>
-458
 <li><a href="#why-us">Why Choose Us</a></li>
-459
 <li><a href="#faq">FAQs</a></li>
-460
 <li><a href="#contact">Contact</a></li>
-461
 </ul>
-462
 </nav>
-463
 </div>
-464
 </header>
-465
 
-466
 <main id="main-content">
-467
 
-468
 <section class="hero" id="home">
-469
 <div class="container">
-470
 <h1>Professional SEO &amp; Digital Marketing Agency in Pakistan</h1>
-471
 
-472
 <p>
-473
 KN SEO brings together an experienced team dedicated to helping
-474
 businesses strengthen their online presence. We provide strategic
-475
 website optimization, quality content, link building and digital
-476
 marketing services designed around real business objectives.
-477
 </p>
-478
 
-479
 <a href="#contact" class="btn">Discuss Your Project</a>
-480
 </div>
-481
 </section>
-482
 
-483
 <section id="about">
-484
 <div class="container about-grid">
-485
 
-486
 <div>
-487
 <h2>About KN SEO</h2>
-488
 
-489
 <p>
-490
 KN SEO is a professional digital marketing agency serving businesses
-491
 across Pakistan. Our team combines practical experience, research
-492
 and strategic thinking to improve website quality and online visibility.
-493
 </p>
-494
 
-495
 <p>
-496
 We understand that every business has different goals. Our approach
-497
 focuses on understanding each client's industry, audience and
-498
 competition before developing a suitable strategy.
-499
 </p>
-500
 
-501
 <p>
-502
 From website improvements to content development and link building,
-503
 we aim to deliver professional work with transparent communication
-504
 and a focus on long-term business growth.
-505
 </p>
-506
 </div>
-507
 
-508
 <div class="about-panel">
-509
 <h2>Our Mission</h2>
-510
 <p>
-511
 To help businesses reach relevant audiences through useful content,
-512
 responsible optimization and effective digital strategies.
-513
 </p>
-514
 
-515
 <h2>Our Vision</h2>
-516
 <p>
-517
 To become a trusted digital growth partner for companies throughout
-518
 Pakistan through quality service and lasting client relationships.
-519
 </p>
-520
 </div>
-521
 
-522
 </div>
-523
 </section>
-524
 
-525
 <section class="services" id="services">
-526
 <div class="container">
-527
 
-528
 <div class="section-heading">
-529
 <h2>Our Professional Services</h2>
-530
 <p>
-531
 Complete digital solutions to improve your website's quality,
-532
 visibility and customer experience.
-533
 </p>
-534
 </div>
-535
 
-536
 <div class="service-grid">
-537
 
-538
 <article class="service-card">
-539
 <h3>Keyword Research</h3>
-540
 <p>Researching relevant search terms, competition and customer intent.</p>
-541
 </article>
-542
 
-543
 <article class="service-card">
-544
 <h3>On-Page Optimization</h3>
-545
 <p>Improving page titles, headings, content structure and internal links.</p>
-546
 </article>
-547
 
-548
 <article class="service-card">
-549
 <h3>Technical SEO</h3>
-550
 <p>Reviewing indexing, crawling, mobile usability and technical website issues.</p>
-551
 <p><a href="/blog#what-off-page-seo-is">Related guide: off-page SEO</a></p>
-552
 </article>
-553
 
-554
 <article class="service-card">
-555
 <h3>Link Building</h3>
-556
 <p>Relevant outreach, contextual placements and suitable publishing opportunities.</p>
-557
 <p><a href="/blog#guest-post-checklist">Related guides: guest post checklist</a></p>
-558
 </article>
-559
 
-560
 <article class="service-card">
-561
 <h3>Content Writing</h3>
-562
 <p>Developing informative articles, website copy and service page content.</p>
-563
 <p><a href="/blog#guest-posting-outreach">Related guide: guest posting and outreach</a></p>
-564
 </article>
-565
 
-566
 <article class="service-card">
-567
 <h3>Local SEO</h3>
-568
 <p>Helping local businesses improve their visibility in relevant local searches.</p>
-569
 <p><a href="/blog#latest-guides">Related guides: local SEO checklist</a></p>
-570
 </article>
-571
 
-572
 <article class="service-card">
-573
 <h3>Website SEO Audit</h3>
-574
 <p>Identifying technical, content and website optimization opportunities.</p>
-575
 </article>
-576
 
-577
 <article class="service-card">
-578
 <h3>Competitor Analysis</h3>
-579
 <p>Studying competitor strategies and identifying opportunities for improvement.</p>
-580
 </article>
-581
 
-582
 <article class="service-card">
-583
 <h3>Digital Marketing</h3>
-584
 <p>Developing practical online marketing strategies around business objectives.</p>
-585
 </article>
-586
 
-587
 </div>
-588
 </div>
-589
 </section>
-590
 
-591
 <section id="why-us">
-592
 <div class="container">
-593
 
-594
 <div class="section-heading">
-595
 <h2>Why Choose KN SEO?</h2>
-596
 <p>
-597
 A professional team, thoughtful planning and a quality-focused
-598
 approach to every project.
-599
 </p>
-600
 </div>
-601
 
-602
 <div class="why-grid">
-603
 
-604
 <div class="why-item">
-605
 <h3>Experienced Team</h3>
-606
 <p>Practical knowledge across website optimization and digital marketing.</p>
-607
 </div>
-608
 
-609
 <div class="why-item">
-610
 <h3>Research-Based Strategy</h3>
-611
 <p>Recommendations informed by your website, industry and audience.</p>
-612
 </div>
-613
 
-614
 <div class="why-item">
-615
 <h3>Professional Communication</h3>
-616
 <p>Clear project discussions and realistic expectations.</p>
-617
 </div>
-618
 
-619
 <div class="why-item">
-620
 <h3>Quality-Focused Delivery</h3>
-621
 <p>Attention to relevance, content quality and sustainable practices.</p>
-622
 </div>
-623
 
-624
 </div>
-625
 </div>
-626
 </section>
-627
 
-628
 <section class="coverage">
-629
 <div class="container">
-630
 <h2>Serving Businesses Across Pakistan</h2>
-631
 <p>
-632
 We work with businesses in different industries and locations.
-633
 Our services are available to clients throughout Pakistan.
-634
 </p>
-635
 
-636
 <div class="cities">
-637
 <span>Lahore</span>
-638
 <span>Karachi</span>
-639
 <span>Islamabad</span>
-640
 <span>Rawalpindi</span>
-641
 <span>Faisalabad</span>
-642
 <span>Multan</span>
-643
 <span>Peshawar</span>
-644
 <span>Quetta</span>
-645
 <span>Gujranwala</span>
-646
 <span>Sialkot</span>
-647
 </div>
-648
 </div>
-649
 </section>
-650
 
-651
 <section id="faq">
-652
 <div class="container">
-653
 <div class="section-heading">
-654
 <h2>Frequently Asked Questions</h2>
-655
 </div>
-656
 
-657
 <div class="faq">
-658
 
-659
 <details>
-660
 <summary>What services does KN SEO provide?</summary>
-661
 <p>We provide technical optimization, keyword research, link building,
-662
 content writing, local SEO and website audits.</p>
-663
 </details>
-664
 
-665
 <details>
-666
 <summary>Does KN SEO work throughout Pakistan?</summary>
-667
 <p>Yes. We serve businesses across Pakistan and can discuss projects remotely.</p>
-668
 </details>
-669
 
-670
 <details>
-671
 <summary>How long does it take to see progress?</summary>
-672
 <p>Results depend on your website, industry, competition and the work
-673
 required. Search improvements generally take time and ongoing effort.</p>
-674
 </details>
-675
 
-676
 <details>
-677
 <summary>Do you guarantee Google rankings?</summary>
-678
 <p>No. We do not promise specific rankings. We focus on professional,
-679
 responsible optimization and measurable progress.</p>
-680
 </details>
-681
 
-682
 </div>
-683
 </div>
-684
 </section>
-685
 
-686
 <section class="contact" id="contact">
-687
 <div class="container">
-688
 
-689
 <div class="section-heading">
-690
 <h2>Contact KN SEO</h2>
-691
 <p>Tell us about your website and your digital growth objectives.</p>
-692
 </div>
-693
 
-694
 <div class="contact-box">
-695
-<p class="contact-label">Email us at</p>
-696
+<form id="contactForm" method="post" action="/api/contact">
 
-697
-<a class="email-address" href="mailto:YOUR-KNSEO-GMAIL@gmail.com">YOUR-KNSEO-GMAIL@gmail.com</a>
-698
+<label for="name">Your Name</label>
+<input id="name" name="name" required placeholder="Your name">
 
-699
-<p>
-700
-<a class="btn"
-701
-   href="mailto:YOUR-KNSEO-GMAIL@gmail.com?subject=SEO%20Enquiry%20-%20KN%20SEO&amp;body=Name%3A%0D%0AWebsite%20URL%3A%0D%0ARequirements%3A%0D%0A">Send Us an Email</a>
-702
-</p>
-703
+<label for="email">Email Address</label>
+<input id="email" name="email" type="email" required placeholder="Your email">
 
-704
-<p class="contact-note">
-705
-Please include your name, website URL and requirements. We will reply as soon as possible.
-706
-</p>
-707
+<label for="website">Website URL</label>
+<input id="website" name="website" type="url" placeholder="https://example.com">
+
+<label for="message">Your Requirements</label>
+<textarea id="message" name="message" required
+placeholder="Tell us about your project"></textarea>
+
+<div class="honeypot" aria-hidden="true">
+<label for="company">Leave this field empty</label>
+<input id="company" name="company" tabindex="-1" autocomplete="off">
 </div>
-708
 
-709
+<button class="btn" type="submit">Send Enquiry</button>
+<p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+</form>
 </div>
-710
+</div>
 </section>
-711
 
-712
 </main>
-713
 
-714
 <a class="whatsapp-button"
-715
    href="https://wa.me/923074206254?text=Hello%20KN%20SEO%2C%20I%20would%20like%20to%20discuss%20a%20project."
-716
    target="_blank"
-717
    rel="noopener noreferrer"
-718
    aria-label="Chat with KN SEO on WhatsApp">
-719
 <svg viewBox="0 0 32 32" aria-hidden="true">
-720
 <path d="M16.04 3C8.86 3 3 8.82 3 15.96c0 2.29.61 4.53 1.77 6.5L3 29l6.69-1.73a13.1 13.1 0 0 0 6.35 1.62C23.22 28.89 29 23.07 29 15.96S23.22 3 16.04 3zm7.68 18.38c-.34.96-1.99 1.83-2.76 1.94-.71.11-1.62.15-2.62-.16-.61-.18-1.39-.45-2.39-.88-4.21-1.82-6.96-6.05-7.17-6.33-.21-.28-1.71-2.28-1.71-4.35 0-2.07 1.09-3.09 1.47-3.51.39-.42.85-.53 1.13-.53h.81c.26.01.61-.1.95.72.34.82 1.17 2.86 1.27 3.07.11.21.17.46.04.74-.14.28-.21.46-.42.71-.21.25-.44.56-.63.75-.21.21-.43.44-.19.86.25.43 1.09 1.79 2.34 2.9 1.61 1.43 2.96 1.87 3.38 2.08.42.21.67.18.92-.11.25-.28 1.07-1.24 1.35-1.67.29-.42.56-.35.95-.21.39.14 2.49 1.17 2.91 1.38.42.21.71.32.81.5.1.18.1 1.03-.24 1.99z"/>
-721
 </svg>
-722
 <span>WhatsApp</span>
-723
 </a>
-724
 
-725
 <footer>
-726
 <div class="container">
-727
 <a href="#home" class="logo">KN <span>SEO</span></a>
-728
 <p>Professional digital marketing and website optimization services across Pakistan.</p>
-729
-<p>Email: <a href="mailto:YOUR-KNSEO-GMAIL@gmail.com" style="color:#54a0ff;">YOUR-KNSEO-GMAIL@gmail.com</a></p>
-730
 <p>© <span id="year"></span> KN SEO. All rights reserved.</p>
-731
 </div>
-732
 </footer>
-733
 
-734
 <script>
-735
 /* Automatically use the current domain */
-736
 (function() {
-737
   const canonical = document.getElementById("canonical");
-738
   const ogUrl = document.getElementById("og-url");
-739
 
-740
   const currentURL = window.location.origin + window.location.pathname;
-741
 
-742
   canonical.href = currentURL;
-743
   ogUrl.content = currentURL;
-744
 
-745
   const schema = document.getElementById("seo-schema");
-746
   const data = JSON.parse(schema.textContent);
-747
 
-748
   data["@graph"].forEach(item => {
-749
     if (item["@id"] === "#organization") {
-750
       item["@id"] = currentURL + "#organization";
-751
       item.url = window.location.origin + "/";
-752
     }
-753
 
-754
     if (item["@id"] === "#website") {
-755
       item["@id"] = currentURL + "#website";
-756
       item.url = window.location.origin + "/";
-757
       item.publisher["@id"] = currentURL + "#organization";
-758
     }
-759
   });
-760
 
-761
   schema.textContent = JSON.stringify(data);
-762
 })();
-763
 
-764
 /* Mobile navigation */
-765
 const menuButton = document.getElementById("menuButton");
-766
 const navLinks = document.getElementById("navLinks");
-767
 
-768
 menuButton.addEventListener("click", function() {
-769
   navLinks.classList.toggle("active");
-770
 });
-771
 
-772
 document.querySelectorAll(".nav-links a").forEach(link => {
-773
   link.addEventListener("click", () => navLinks.classList.remove("active"));
-774
 });
-775
 
-776
 /* Copyright year */
-777
 document.getElementById("year").textContent = new Date().getFullYear();
-778
-</script>
-779
 
-780
+/* Contact form */
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const submitButton = form.querySelector('button[type="submit"]');
+  const status = document.getElementById("formStatus");
+  status.textContent = "Sending your enquiry...";
+  status.className = "form-status";
+  submitButton.disabled = true;
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    });
+
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      throw new Error(result.error || "Your enquiry could not be sent. Please try again.");
+    }
+
+    form.reset();
+    status.textContent = "Thank you. Your enquiry has been sent.";
+    status.classList.add("success");
+  } catch (error) {
+    status.textContent = error.message || "Your enquiry could not be sent. Please try again.";
+    status.classList.add("error");
+  } finally {
+    submitButton.disabled = false;
+  }
+});
+</script>
+
 </body>
-781
 </html>
-782
